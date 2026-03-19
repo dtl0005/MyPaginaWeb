@@ -1,0 +1,99 @@
+body{
+    background-image: url(otra.jpg);
+}
+.titulo {
+    color: yellow;
+    font-size: 50px;
+    text-align: center;
+    text-shadow: 
+        -1px -1px 0 red,  
+         1px -1px 0 red,
+        -1px  1px 0 red,
+         1px  1px 0 red;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.minimenu{
+    position: relative;
+    right: -65%;
+    top: -30px;
+    font-size: 20px;
+    
+   
+}
+
+.Principal {
+    display: block;      /* hace que la imagen sea un bloque */
+    margin: 20px auto;   /* la centra horizontalmente y agrega margen superior e inferior */
+    max-width: 100%;     /* se adapta al ancho de la pantalla */
+    height: auto;        /* mantiene proporción */
+}
+
+.ListaAlbumes{
+    color: aliceblue;
+}
+
+.info{
+    color: white;
+    font-family: 'Courier New', Courier, monospace
+}
+
+body{
+  max-width:1000px ;
+    margin: auto;
+}
+.container{
+  
+    gap: 100px;
+}
+
+
+.section{
+    display: flex;               /* convierte el contenedor en flexbox */
+    justify-content: center;     /* centra horizontalmente los discos */
+    gap: 40px;                   /* espacio entre discos */
+    padding-top: 100px;
+    background-color: rgb(255, 187, 0);
+}
+
+.OFFICIAL{
+    position: relative;
+    left: 690px;
+    top: -50px;
+}
+.listen-button {
+    display: block;
+    margin: 20px auto;
+    text-align: center;
+    text-decoration: none;
+    color: yellow;
+    background-color: rgb(184, 0, 0);
+    height: 50px;
+    width: 140px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    line-height: 50px;
+}
+
+.listen-button:hover{
+    background-color: rgb(220, 20, 20);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.4);
+}
+
+.minimenu a{
+    color: black;        /* Cambia esto por el color que quieras */
+    text-decoration: none; /* Opcional: quita el subrayado */
+    font-weight: bold;
+    position: relative;
+    /* margin-right: 70px; */
+    
+}
+
+
+.minimenu a:hover{
+    color: gold;
+
+}
