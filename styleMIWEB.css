@@ -1,27 +1,42 @@
+
 body{
-    background-image: url(otra.jpg);
+    background-image: url(img/conc.jpg);
 }
 .titulo {
-    color: yellow;
-    font-size: 50px;
+    color: yellow;  
+    font-size: 140px;
     text-align: center;
     text-shadow: 
         -1px -1px 0 red,  
          1px -1px 0 red,
         -1px  1px 0 red,
          1px  1px 0 red;
-    font-family:'Times New Roman', Times, serif;
+    font-family:'MiFuentePersonalizada', Times, serif;
+    top: 10px;
+
 }
 
-.minimenu{
+.listen-button {
+    display: block;
+    margin: 20px auto;
     position: relative;
-    right: -65%;
-    top: -30px;
-    font-size: 20px;
-    
-   
+    top: 460px; 
 }
 
+.disco {
+    background: linear-gradient(to bottom, rgb(255, 174, 0), rgba(0, 128, 0, 0.2));
+    padding: 10px;
+    display: inline-block;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.textocentro{
+    position: relative;
+    right: 2%;
+    background-color: rgb(228, 209, 0);
+
+}
 .Principal {
     display: block;      /* hace que la imagen sea un bloque */
     margin: 20px auto;   /* la centra horizontalmente y agrega margen superior e inferior */
@@ -29,8 +44,34 @@ body{
     height: auto;        /* mantiene proporción */
 }
 
-.ListaAlbumes{
-    color: aliceblue;
+h1.titulo {
+    margin-bottom: 0px;
+}
+
+.dixiechicken{
+    position: relative;
+    top: -400px;
+    left: 50%;
+}
+
+.tormenta{
+    position: relative;
+    top: -300px;
+}
+
+.waiting{
+    position: relative;
+
+}
+
+.video{
+    position: relative;
+    top: 60px;
+}
+.last{
+    position: relative;
+    top: -740px;
+    
 }
 
 .info{
@@ -38,22 +79,79 @@ body{
     font-family: 'Courier New', Courier, monospace
 }
 
+.OFFICIAL{
+  font-weight: 900;
+  font-size: 17px;
+  color: black;
+}
+
+.disco img {
+  transition: transform 0.8s ease;
+
+}
+
+.disco img:hover {
+  transform: rotate(360deg);
+
+}
+
+
+.Glowell{
+  position: relative;
+ margin-top: 60px;
+
+}
+
+.guapa{
+
+  position: relative;
+  margin-top: -370px;
+}
+
+.textoGuitarra{
+  position: relative;
+  width: 420px;
+  right: -770px;
+  top: -360px;
+}
+
+.guitarras-pequeñas img {
+    position: relative;
+    width: 140px;   /* cambia este valor si quieres más grande o más pequeño */
+    height: auto;  /* mantiene proporción */
+    margin: 10px;  /* espacio entre ellas */
+    right: -750px;
+    top: -430px;
+}
+
 body{
-  max-width:1000px ;
+  max-width: 1000px;
     margin: auto;
 }
+
+
 .container{
   
     gap: 100px;
 }
 
+#video {
+    display: none;
+  
+}
+
+.video{
+    position: relative;
+    right: -370px;
+    top: -250px;
+}
 
 .section{
     display: flex;               /* convierte el contenedor en flexbox */
     justify-content: center;     /* centra horizontalmente los discos */
     gap: 40px;                   /* espacio entre discos */
     padding-top: 100px;
-    background-color: rgb(255, 187, 0);
+    background-color: rgb(0, 104, 165);
 }
 
 .OFFICIAL{
@@ -61,7 +159,13 @@ body{
     left: 690px;
     top: -50px;
 }
+.textoGuitarra{
+
+    color: yellow;
+    background-color: rgb(95, 69, 0);
+}
 .listen-button {
+    
     display: block;
     margin: 20px auto;
     text-align: center;
@@ -84,16 +188,158 @@ body{
 }
 
 .minimenu a{
-    color: black;        /* Cambia esto por el color que quieras */
+    color: rgb(255, 251, 0); /* Cambia esto por el color que quieras */
     text-decoration: none; /* Opcional: quita el subrayado */
     font-weight: bold;
     position: relative;
-    /* margin-right: 70px; */
+    right: -90px; 
+    
+}
+
+.minimenu a:hover{
+    color: rgb(255, 0, 0);
     
 }
 
 
-.minimenu a:hover{
-    color: gold;
+.album {
+    position: relative;
+    width: 400px;
+}
+
+.album img,
+.album video {
+    width: 100%;
+    display: block;
+
+}
+
+/* el video oculto al inicio */
+.album-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    object-fit: cover;
+}
+
+/* HOVER */
+.album:hover .album-img {
+    opacity: 0;
+}
+
+.album:hover .album-video {
+    opacity: 1;
+}
+
+.grid-albums{
+    display: grid;
+    grid-template-columns: repeat(2, 400px);
+    gap: 20px;
+    justify-content: center;
+}
+
+/* FUENTES */
+@media (max-width: 768px) {
+
+  body {
+    max-width: 100%;
+    margin: 0;
+    padding: 10px;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .titulo {
+    font-size: 12vw;
+    top: 0;
+  }
+
+  h1.titulo {
+    margin-bottom: 10px;
+  }
+
+  .listen-button {
+    position: static;
+    width: 100%;
+    max-width: 220px;
+    margin: 20px auto;
+  }
+
+  .disco {
+    width: 90%;
+  }
+
+  .textocentro {
+    position: static;
+    text-align: center;
+  }
+
+  .Principal {
+    width: 100%;
+  }
+
+  /* ❌ Quitamos posiciones rotas */
+  .dixiechicken,
+  .tormenta,
+  .waiting,
+  .video,
+  .last,
+  .OFFICIAL {
+    position: static;
+    top: 0;
+    left: 0;
+  }
+
+  .video {
+    margin-top: 20px;
+  }
+
+  .info {
+    text-align: center;
+    font-size: 14px;
+  }
+
+  .guitarras-pequeñas {
+    width: 100%;
+  }
+
+  .container {
+    gap: 20px;
+  }
+
+  .section {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding-top: 40px;
+  }
+
+  .textoGuitarra {
+    text-align: center;
+    padding: 10px;
+  }
+
+  .minimenu a {
+    position: static;
+    display: block;
+    text-align: center;
+    margin: 10px 0;
+  }
+
+  .album {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .grid-albums {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
 
 }
